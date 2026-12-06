@@ -1,0 +1,25 @@
+{
+  "Name": "Post-hypnotic Suggestions of Safety and Neuronal Signals of Reward Sensitivity",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Barbara Schmidt"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.5233656",
+      "URL": "https://zenodo.org/records/5233656"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1111/psyp.14015",
+    "https://zenodo.org/records/5233656",
+    "https://doi.org/10.5281/zenodo.5233655"
+  ],
+  "EthicsApprovals": [
+    "The study was carried out in line with the Declaration of Helsinki and was approved by the ethics committee of the Faculty of Social and Behavioral Sciences of the Friedrich Schiller University Jena."
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

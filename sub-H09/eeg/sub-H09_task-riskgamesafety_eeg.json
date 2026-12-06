@@ -1,0 +1,19 @@
+{
+  "TaskName": "Risk game after post-hypnotic safety or control trigger",
+  "Manufacturer": "Brain Products",
+  "PowerLineFrequency": "n/a",
+  "SamplingFrequency": 500.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 4202.478,
+  "RecordingType": "continuous",
+  "EEGReference": "n/a",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "based on the extended 10/20 system",
+  "EEGChannelCount": 62,
+  "EOGChannelCount": 1,
+  "ECGChannelCount": 1,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "TaskDescription": "After hypnosis and a post-hypnotic suggestion of safety, participants played a risk game in which they could win monetary rewards, once using the post-hypnotic trigger of safety (safety condition) and once using a control trigger (control condition), in balanced order (Zenodo record description; Boehmer & Schmidt 2022, Psychophysiology)."
+}

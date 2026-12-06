@@ -1,0 +1,40 @@
+# Post-hypnotic Suggestions of Safety and Neuronal Signals of Reward Sensitivity
+
+## What this dataset is
+
+BIDS (raw) EEG dataset: Post-hypnotic Suggestions of Safety and Neuronal Signals of Reward Sensitivity. This deposit contains 24 participant(s); 24 EEG recording(s); task(s): riskgamesafety. Source record: https://zenodo.org/records/5233656.
+We tested 24 highly suggestible participants in two experimental conditions in an EEG study. In the beginning of the experiment, all participants were hypnotized and suggested to feel safe. The feeling of safety was associated with a post-hypnotic trigger that elicits the feeling of safety afterwards. After the termination of the hypnotic state, participants completed two experimental conditions in balanced order. In the safety condition, participants used the post-hypnotic trigger of safety and played a risk game where they could win monetary rewards. In the control condition, participants used a control trigger and played the same risk game. In a follow-up survey, we asked participants if the post-hypnotic trigger of safety still worked. EEG data were recorded with Brain Vision Recorder and analyzed with Matlab and EEGlab. All data were analyzed with R. The results are published here: Boehmer, J., & Schmidt, B. (2022). Safety on demand: Post-hypnotic suggestions of safety reduce neural signals of reward sensitivity with long-term beneficial effects. Psychophysiology https://doi.org/10.1111/psyp.14015
+
+This BIDS dataset contains 24 recordings (24 BrainVision) from 24 subject labels, 27.7 h of data in total (measured from the file headers).
+
+
+## Citation and contact
+
+Barbara Schmidt. "Post-hypnotic Suggestions of Safety and Neuronal Signals of Reward Sensitivity". https://zenodo.org/records/5233656. This deposit is a signal-identical BIDS conversion of that release.
+
+## Source
+Upstream record: Post-hypnotic Suggestions of Safety and Neuronal Signals of Reward Sensitivity, https://doi.org/10.5281/zenodo.5233656 (CC-BY-4.0), retrieved 2026-12-06.
+Associated publication: https://doi.org/10.1111/psyp.14015
+
+## What was converted
+- Every EEG/physiological recording in BrainVision format found in the upstream record, one BIDS recording per upstream file. Subject, session, task, run and acquisition labels come from a mapping of the upstream recording files written by reading the upstream record, its documentation files and its publication (the basis of each file's labels is quoted in the mapping, which is not part of this deposit).
+- BrainVision files (header, marker and data file) are copied apart from file renaming and the references between the three files (anonymisation edits, if any were made, are listed below); the markers are also listed in `events.tsv`.
+- The file names of this upstream record do not carry subject or task labels. Subject, session, task, run and acquisition labels were assigned file by file by reading the upstream record, its documentation files and its publication; 24 subject labels result.
+
+- Anonymisation edit in BrainVision marker files: the acquisition date/time field of the `New Segment` marker is set to `19000101000000000000` in 24 of the 24 .vmrk files (the NEMAR identifier sanitiser replaces the recording date); marker positions, types and descriptions are unchanged.
+
+## What was left out
+Files of the upstream record that are not recordings are not part of this deposit: 18 .txt file(s); 5 .m file(s); 5 .tif file(s); 4 .r file(s); 4 .csv file(s). See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
+
+## Conversion
+
+Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering the underlying signal values. Sidecar sampling frequency: 500.0 Hz.
+
+## Licence and ethics status (2026-12-06)
+
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
+- Ethics approvals recorded in dataset_description.json: The study was carried out in line with the Declaration of Helsinki and was approved by the ethics committee of the Faculty of Social and Behavioral Sciences of the Friedrich Schiller University Jena.
+
+## At a glance
+
+- 24 participant(s); 24 EEG recording(s); task(s): riskgamesafety; device (sidecar): Brain Products; sampling 500.0 Hz (conversion is signal-identical; details in Conversion above).
