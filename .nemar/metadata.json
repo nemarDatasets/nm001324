@@ -1,0 +1,87 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Barbara Schmidt": {
+      "orcid": "0000-0002-6828-5546",
+      "affiliations": [
+        {
+          "name": "University of Jena"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.5233656",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1111/psyp.14015",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.5281/zenodo.5233655",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001324",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001324",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Post-hypnotic Suggestions of Safety and Neuronal Signals of Reward Sensitivity",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "5.94 GB (50 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "description": "EEG dataset from 24 highly suggestible participants who were hypnotized and given a post-hypnotic suggestion of safety linked to a trigger. Participants then played a monetary risk game under a safety-trigger condition and a control-trigger condition, in balanced order, to test how post-hypnotic safety affects neural signals of reward sensitivity. A follow-up survey assessed whether the trigger still worked. This is a BIDS conversion of the original Zenodo release.",
+  "methods_description": "EEG was recorded with Brain Vision Recorder at 500 Hz using Brain Products equipment. Participants were hypnotized and given a safety suggestion tied to a post-hypnotic trigger. They then completed a risk game with monetary rewards in a safety-trigger condition and a control-trigger condition, in balanced order. Data were analyzed with Matlab, EEGLAB and R.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Hypnosis",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D006990"
+    },
+    {
+      "term": "post-hypnotic suggestion"
+    },
+    {
+      "term": "reward sensitivity"
+    },
+    {
+      "term": "safety"
+    },
+    {
+      "term": "risk game"
+    }
+  ],
+  "source_hash": "d527c741c817035b01320bf0b912b888af3e83643a0221e74e169993e1912545"
+}
