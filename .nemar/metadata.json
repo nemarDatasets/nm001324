@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Post-hypnotic Suggestions of Safety and Neuronal Signals of Reward Sensitivity",
-  "description": "Raw continuous 64-channel EEG (BrainVision, 500 Hz) from 24 highly suggestible adults who received a post-hypnotic suggestion of safety. Participants then played a monetary risk game in balanced order, once with the safety trigger and once with a control trigger. The recordings also cover the hypnosis procedure and a delay game. The dataset examines how post-hypnotic safety suggestions modulate neural signals of reward sensitivity.",
-  "methods_description": "EEG was recorded continuously at 500 Hz from 64 channels, referenced to FCz. Of these channels, 62 were scalp EEG and two were EOG and ECG. Each participant was hypnotized and given a post-hypnotic safety suggestion. They then played a monetary risk game in safety-trigger and control-trigger conditions, with order balanced across participants. The recordings are unprocessed, with no filtering, re-referencing, resampling or epoching applied.",
+  "description": "Raw continuous BrainVision EEG (500 Hz, 64 channels) from 24 highly suggestible adults who received a post-hypnotic suggestion of safety and then played a monetary risk game under a safety trigger and a control trigger. Each recording also covers the hypnosis procedure and a delay game. The dataset supports investigation of how post-hypnotic safety suggestions affect neural signals of reward sensitivity.",
+  "methods_description": "Each participant was hypnotized and given a post-hypnotic suggestion of safety. They then played a monetary risk game in two balanced-order conditions, one with the safety trigger and one with a control trigger, followed by a delay game. EEG was recorded continuously at 500 Hz from 64 amplifier channels (62 scalp EEG plus EOG and ECG), referenced to FCz. The recordings are raw, with no filtering or re-referencing applied.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -37,7 +37,7 @@
       "term": "risk game"
     },
     {
-      "term": "reward sensitivity"
+      "term": "safety"
     }
   ],
   "related_identifiers": [
@@ -80,5 +80,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "8af8138193c3fa29e2f94f962dca1665d33c584df26afaa4b8c02a88cb136d2c"
+  "source_hash": "b0399b813d9ef39b4ecacee1b33b9341aea5345fffc9dc91ad41a0c8114292cd"
 }
