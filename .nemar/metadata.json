@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Post-hypnotic suggestions of safety: raw EEG during hypnosis, a risk game and a delay game (24 participants)",
+  "title": "Post-hypnotic Suggestions of Safety and Neuronal Signals of Reward Sensitivity",
   "description": "Raw BrainVision EEG (500 Hz, 64 channels) from 24 highly suggestible adults who received a hypnotic induction and a post-hypnotic suggestion of safety. Participants then played a monetary risk game, once with the safety trigger and once with a control trigger, in balanced order. Each continuous recording also covers the hypnosis procedure and a delay game. The data support research on how hypnotic suggestion affects neural signals of reward sensitivity.",
   "methods_description": "EEG was recorded continuously at 500 Hz from 64 channels, including EOG and ECG channels, with FCz as the reference. Each session included hypnosis induction, a post-hypnotic safety suggestion, a risk game in safety and control conditions in balanced order, and a delay game. Recordings are raw, with no filtering, re-referencing, resampling or epoching applied.",
   "license": "CC-BY-4.0",

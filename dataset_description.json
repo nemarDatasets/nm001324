@@ -1,5 +1,5 @@
 {
-  "Name": "Post-hypnotic suggestions of safety: raw EEG during hypnosis, a risk game and a delay game (24 participants)",
+  "Name": "Post-hypnotic Suggestions of Safety and Neuronal Signals of Reward Sensitivity",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -9,7 +9,8 @@
   "SourceDatasets": [
     {
       "DOI": "10.5281/zenodo.5233656",
-      "URL": "https://zenodo.org/records/5233656"
+      "URL": "https://zenodo.org/records/5233656",
+      "Version": "1"
     }
   ],
   "ReferencesAndLinks": [
@@ -19,6 +20,6 @@
   "EthicsApprovals": [
     "The study was carried out in line with the Declaration of Helsinki and was approved by the ethics committee of the Faculty of Social and Behavioral Sciences of the Friedrich Schiller University Jena."
   ],
-  "Version": "1.0.2",
+  "Version": "1.0.3",
   "HowToAcknowledge": "Please cite the source record (Schmidt, 2021, 'Post-hypnotic Suggestions of Safety and Neuronal Signals of Reward Sensitivity', Zenodo, doi:10.5281/zenodo.5233656) and the publication Böhmer & Schmidt (2022), Psychophysiology 59(7):e14015, doi:10.1111/psyp.14015."
 }

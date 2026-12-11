@@ -1,3 +1,9 @@
+1.0.3 2026-12-11
+  - Metadata-only revision answering NEMAR review UID 223118: Name, README heading and NEMAR metadata title now use the published source dataset title "Post-hypnotic Suggestions of Safety and Neuronal Signals of Reward Sensitivity" (Zenodo, doi:10.5281/zenodo.5233656, version 1), replacing the descriptive title set in 1.0.2.
+  - README keeps the EEG recording scope and task details (24 continuous BrainVision recordings covering hypnosis, the risk game in safety and control conditions, and the delay game) and explicitly separates them from the source record's supplementary behavioural/ERP tables, trigger list, scripts and figures not included here. Version 1 recorded explicitly in SourceDatasets; source CC-BY-4.0 licence and Barbara Schmidt creator attribution preserved.
+  - Added .gitattributes so JSON, TSV, HTML, VHDR, VMRK, Markdown, README and CHANGES stay in regular Git. No recordings or sidecars changed.
+  - Version in dataset_description.json set to 1.0.3 (was 1.0.2).
+
 1.0.2 2026-12-07
   - Name and README title now say what the dataset contains (raw EEG of 24 participants during hypnosis, a risk game and a delay game); the source record title, author and DOI are kept in the README Source and Citation sections and in HowToAcknowledge.
   - README rewritten: which source files were converted (24 BrainVision recordings) and which were left out, participant count from the record and the publication, the task label and what each recording covers (including the delay game shown by the markers), the record's trigger code definitions, the channel layout (62 EEG, EOG, ECG), and the NeuralReport summary.
@@ -14,4 +20,4 @@
   - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
 
 1.0.0 2026-12-06
-  - NEMAR BIDS conversion of Post-hypnotic Suggestions of Safety and Neuronal Signals of Reward Sensitivity (DOI 10.5281/zenodo.5233656): recordings converted without altering the signals.
+  - NEMAR BIDS conversion of Post-hypnotic Suggestions of Safety and Neuronal Signals of Reward Sensitivity (DOI 10.5281/zenodo.5233656): recordings converted with unmodified signal samples.

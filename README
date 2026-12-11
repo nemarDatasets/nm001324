@@ -1,6 +1,8 @@
-# Post-hypnotic suggestions of safety: raw EEG during hypnosis, a risk game and a delay game (24 participants)
+# Post-hypnotic Suggestions of Safety and Neuronal Signals of Reward Sensitivity
 
 ## What this dataset is
+
+**Scope of this NEMAR copy (raw EEG only):** the title above is the published title of the Zenodo source record (https://doi.org/10.5281/zenodo.5233656, version 1, published 2021-08-22, CC-BY-4.0). This NEMAR copy contains only the 24 raw continuous BrainVision EEG recordings (`H01` to `H24`, 27.69 h, `task-riskgamesafety`, covering the hypnosis procedure, the monetary risk game in post-hypnotic safety and control conditions, and the delay game). The source record's supplementary files — behavioural and questionnaire CSV tables, ERP mean-amplitude and trial-list text files, trigger description text file, R and MATLAB analysis scripts, and TIFF figures — are not included here and remain available in the Zenodo release.
 
 Raw EEG (BrainVision, 500 Hz) from 24 highly suggestible adults. Each participant was hypnotized and given a post-hypnotic suggestion of safety, then played a risk game with monetary rewards in two conditions in balanced order: once using the post-hypnotic safety trigger and once using a control trigger. There is one continuous recording per participant covering the whole session (`task-riskgamesafety`): according to the markers and the record's trigger list, each recording also contains the hypnosis procedure and a delay game played in a control and a hypnosis condition, which the publication does not report. EEG only: the record's behavioural, questionnaire and analysis files are not included. The recordings are raw: no filtering, re-referencing, resampling or epoching was applied.
 
